@@ -1,68 +1,69 @@
 {
-  "generated": "2026-11-27",
-  "start": "2026-05-24",
-  "days":[0,0,0,0,0,0,0,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,1,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8,13,1,0,0,0,0,0,1,0,3,0,0,0,0,0,0,1,0,0,0,0,0,1,1,1,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,1,0,0,1,1,1,2,0,0,0,0,0,0,0,4,0,0,0,2,0,5,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,1,5,0,1,0,1,1,0,1,0,2,0,1,13,7,0,0,0,11,17,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,1,0,0,0,0,0,0,6,0,0,1],
-  "total": 135,
+  "generated": "2026-12-01",
+  "start": "2026-05-31",
+  "days":[5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,2,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8,13,1,0,0,0,0,0,1,0,3,0,0,0,0,0,0,1,0,0,0,0,0,1,1,1,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,0,4,0,0,0,2,0,5,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,1,5,0,1,0,1,1,0,1,0,2,0,1,13,7,0,0,0,11,17,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,1,0,0,0,0,0,0,13,0,0,12,3,0,8,0],
+  "total": 162,
   "lastCommit": {
+    "rig.nvim": "2026-11-30",
+    "dotfiles": "2026-11-30",
+    "snesjhon": "2026-11-28",
+    "me": "2026-11-27",
     "mux.nvim": "2026-11-27",
-    "rig.nvim": "2026-11-24",
-    "dotfiles": "2026-11-24",
     "lazyhire": "2026-09-11",
-    "world": "2026-08-27",
     "gitlab-nvim-theme": "2026-08-26",
     "obsidian-yazi": "2026-06-17",
     "thinkdeep": "2026-06-01"
   },
   "feed": [
     {
+      "date": "2026-11-30",
+      "repo": "rig.nvim",
+      "text": "Modify actions"
+    },
+    {
+      "date": "2026-11-30",
+      "repo": "dotfiles",
+      "text": "Add aerospace changes"
+    },
+    {
+      "date": "2026-11-30",
+      "repo": "rig.nvim",
+      "text": "Add rig replan to rewrite a plan that has gone out of date"
+    },
+    {
+      "date": "2026-11-30",
+      "repo": "rig.nvim",
+      "text": "Say in the contract that review rounds note an author's rebase or merge"
+    },
+    {
+      "date": "2026-11-28",
+      "repo": "snesjhon",
+      "text": "Split repo into site/ and logs/, drop agent files"
+    },
+    {
+      "date": "2026-11-28",
+      "repo": "snesjhon",
+      "text": "Make inner page headers compact"
+    },
+    {
+      "date": "2026-11-28",
+      "repo": "snesjhon",
+      "text": "Revamp snesjhon.com as a minimal static site"
+    },
+    {
       "date": "2026-11-27",
-      "repo": "mux.nvim",
-      "text": "Update defaults for mux state without configs"
+      "repo": "me",
+      "text": "Remove the /lazyhire redirect"
     },
     {
-      "date": "2026-11-24",
-      "repo": "rig.nvim",
-      "text": "Path changes based on mux location"
+      "date": "2026-11-27",
+      "repo": "me",
+      "text": "Use jhonatansalazar.com as the site domain"
     },
     {
-      "date": "2026-11-24",
-      "repo": "dotfiles",
-      "text": "Add mux instead of all of rig"
-    },
-    {
-      "date": "2026-11-24",
-      "repo": "rig.nvim",
-      "text": "Add rig: worktrees, agents, and a board on mux sessions"
-    },
-    {
-      "date": "2026-11-24",
-      "repo": "mux.nvim",
-      "text": "Add mux: terminal sessions in nvim servers"
-    },
-    {
-      "date": "2026-11-17",
-      "repo": "dotfiles",
-      "text": "Add split pane zooming"
-    },
-    {
-      "date": "2026-11-14",
-      "repo": "dotfiles",
-      "text": "Render markdown config"
-    },
-    {
-      "date": "2026-09-11",
-      "repo": "lazyhire",
-      "text": "Released v2.0.1"
-    },
-    {
-      "date": "2026-09-11",
-      "repo": "lazyhire",
-      "text": "Allow the ability to edit settings"
-    },
-    {
-      "date": "2026-08-27",
-      "repo": "world",
-      "text": "Update more reqs"
+      "date": "2026-11-27",
+      "repo": "me",
+      "text": "Single static page built from site.json + weekly GitHub activity"
     }
   ]
 }
